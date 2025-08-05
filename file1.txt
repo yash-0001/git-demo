@@ -1,1 +1,1 @@
-Welcome to Gitsecond line edited
+Welcome to Git
